@@ -1,5 +1,4 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-name="Astro 30" tvg-id="astro30" group-title="Astro",Astro 30
-
-https://1b35f7da211f47bca8f81ad754e8c26c.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH68-dash/default_ott.mpd?astro=true&aws.sessionId=5bcc0567-d4fd-4737-bddb-496b038c905e
+https://1b35f7da211f47bca8f81ad754e8c26c.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH68-dash/default_ott.mpd?astro=true&aws.sessionId=833d498f-4a08-471e-b109-400f0a04a28a
