@@ -2,3 +2,4 @@
 
 #EXTINF:-1 tvg-name="Astro 30" tvg-id="astro30" group-title="Astro",Astro 30
 https://1b35f7da211f47bca8f81ad754e8c26c.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH68-dash/default_ott.mpd?astro=true&aws.sessionId=c7a9a272-7a9d-44e1-ab33-6fc50ecff330
+https://linearjitp-playback.astro.com.my/dash-wv/dashiso/5166/video-stream-4-161778822959244.mp4
