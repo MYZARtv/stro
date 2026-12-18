@@ -3,5 +3,5 @@
 #EXTINF:-1 tvg-name="Astro 30" tvg-id="astro Ria" group-title="Astro",Astro Ria
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream=adaptive.manifest_type=mpd
-https://linears2-playback.astro.com.my/vsg/41D5MFaoaj9FGOx4tHSxw4aYVatFDopP_wjros8yCd9z4=Y2oN/dash-wv/jitp-linearwm/1004/default_ott.mpd
-https://linears2-playback.astro.com.my/vsg/41D5MFaoaj9FGOx4tHSxw4aYVatFDopP_wjros8yCd9z4=Y2oN/dash-wv/jitp-linearwm/1004/160/video-cif-stream-4-161780406917331.m4f
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://linearjitp04-playback.astro.com.my/dash-wv/linear/5027/default_ott.mpd
