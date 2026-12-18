@@ -1,0 +1,6 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="astro30" tvg-name="Astro 30" group-title="ASTRO",Astro 30
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+https://linears2-playback.astro.com.my/vsg/41D5MFaoaj9FGOx4tHSxw4aSY0H2ynCQOXHtekVQeVKbY=IHLM/dash-wv/jitp-linearwm/1004/default_ott.mpd
